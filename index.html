@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b20">
+<title>Ein Brief von Santa Jonas an Pius 🎅</title>
+<style>
+*{box-sizing:border-box}html{min-height:100%;background:#102b20}body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:#fff8e8;background:radial-gradient(ellipse at top,#286044 0,#102b20 65%);overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}.flake{position:absolute;top:-20px;color:#fff;font-size:12px;opacity:.8;animation:fall linear infinite}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+main{width:min(760px,92%);margin:0 auto;padding:52px 0 35px;text-align:center;position:relative;z-index:1}
+.tag{color:#f5d77d;letter-spacing:3px;text-transform:uppercase;font: bold 12px Arial,sans-serif}
+h1{font-size:clamp(34px,7vw,58px);margin:14px 0 8px;text-shadow:0 3px 18px #0008}
+.intro{font-size:18px;color:#e5eadf;margin:0 0 35px}
+.scene{height:310px;display:flex;align-items:center;justify-content:center;perspective:1000px}
+.envelope{position:relative;width:min(440px,90vw);height:250px;cursor:pointer;filter:drop-shadow(0 18px 22px #0008);outline:none}
+.env-back{position:absolute;inset:0;background:#c99a45;border-radius:8px}
+.letter{position:absolute;left:6%;width:88%;height:88%;bottom:5%;background:#fff9e9;color:#27372c;border-radius:4px;padding:24px 18px;transition:transform 1s ease;z-index:2;box-shadow:0 2px 8px #0003}
+.letter strong{display:block;color:#9a302b;font-size:23px;margin-bottom:8px}.letter p{font-size:15px;line-height:1.5;margin:6px}
+.front{position:absolute;inset:0;background:linear-gradient(145deg,#e8bd68,#b77b2e);clip-path:polygon(0 0,50% 57%,100% 0,100% 100%,0 100%);z-index:3;border-radius:8px}
+.flap{position:absolute;inset:0;background:#f0cf83;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .8s ease;z-index:4}
+.seal{position:absolute;z-index:5;left:50%;top:54%;transform:translate(-50%,-50%);width:65px;height:65px;border-radius:50%;background:#9e2528;border:3px solid #e8c66c;display:grid;place-items:center;font-size:31px;box-shadow:0 3px 8px #0005;transition:opacity .3s}
+.envelope.open .flap{transform:rotateX(180deg);z-index:1}.envelope.open .letter{transform:translateY(-150px);transition-delay:.45s}.envelope.open .seal{opacity:0}
+.hint{font:14px Arial,sans-serif;color:#f5d77d;margin-top:8px}
+button{margin-top:20px;border:0;border-radius:30px;padding:13px 25px;background:#f1d17f;color:#392a18;font-weight:bold;font-size:15px;cursor:pointer}
+.wish{display:none;text-align:left;background:#fff9e9;color:#28392e;border-radius:10px;padding:28px;margin:25px auto 0;box-shadow:0 12px 30px #0005;max-width:620px;line-height:1.6}
+.wish.visible{display:block;animation:appear .7s ease}@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.wish h2{text-align:center;color:#9a302b;margin-top:0}.wish ol{padding-left:25px}.wish li{padding:7px 0;font-size:17px}.sign{text-align:right;font-size:20px;color:#9a302b;margin-top:20px}
+footer{font:12px Arial,sans-serif;color:#c5d2c4;margin-top:45px}
+@media(max-width:480px){main{padding-top:35px}.scene{height:270px}.envelope{height:205px}.letter{padding:15px 10px}.letter p{font-size:13px}.envelope.open .letter{transform:translateY(-125px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="snow" aria-hidden="true" id="snow"></div>
+<main>
+<div class="tag">Nordpol · Weihnachtsbriefstelle</div>
+<h1>Post für Pius 🎄</h1>
+<p class="intro">Eine ganz besondere Nachricht ist angekommen …</p>
+<div class="scene">
+<div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Weihnachtsbrief öffnen">
+<div class="env-back"></div>
+<div class="letter"><strong>Lieber Pius!</strong><p>Ein Brief vom Weihnachtsmann ist für dich angekommen.</p><p>Ho ho ho! 🎅</p></div>
+<div class="front"></div><div class="flap"></div><div class="seal">🎅</div>
+</div>
+</div>
+<div class="hint" id="hint">✉️ Klicke auf den Umschlag, um ihn zu öffnen</div>
+<button id="openBtn" type="button">Brief öffnen ✨</button>
+<section class="wish" id="wish">
+<h2>🎁 Dein Wunschzettel 🎁</h2>
+<p>Ho ho ho, Pius!</p>
+<p>Deine Nachricht ist am Nordpol angekommen. Die Elfen haben deinen Wunschzettel sorgfältig vorbereitet. Diese drei Bücher habe ich darauf notiert:</p>
+<ol>
+<li><strong>Die drei ??? – Leise rieselt das Grauen</strong> 🎄</li>
+<li><strong>Die drei ??? – Spuk in Hollywood</strong> 👻</li>
+<li><strong>EXIT – Das Buch: Die drei ??? – Spuk im Tresor</strong> 🔐</li>
+</ol>
+<p>Die Wunschliste ist angekommen. Meine Elfen kümmern sich um den Rest. Und denk daran: Ich sehe alles … sogar, wenn du lachst und „no“ sagst. 😉</p>
+<div class="sign">Ho ho ho!<br>Dein Santa Jonas 🎅</div>
+<p><strong>P.S.:</strong> Ich bin übrigens immer noch umgezogen. Der Südpol ist auch schön. ❄️</p>
+</section>
+<footer>Offizielle Weihnachtskorrespondenz · Nordpol-Zweigstelle Südpol</footer>
+</main>
+<script>
+(function(){
+var snow=document.getElementById('snow');
+for(var i=0;i<32;i++){var f=document.createElement('span');f.className='flake';f.textContent='❄';f.style.left=(Math.random()*100)+'%';f.style.animationDuration=(7+Math.random()*10)+'s';f.style.animationDelay=(-Math.random()*15)+'s';f.style.fontSize=(8+Math.random()*13)+'px';snow.appendChild(f)}
+var env=document.getElementById('envelope'),wish=document.getElementById('wish'),hint=document.getElementById('hint'),btn=document.getElementById('openBtn');
+function open(){if(env.classList.contains('open'))return;env.classList.add('open');hint.textContent='🎅 Der Weihnachtsbrief wird geöffnet …';btn.disabled=true;setTimeout(function(){wish.classList.add('visible');hint.textContent='🎄 Dein Weihnachtsbrief ist geöffnet!';btn.style.display='none'},1100)}
+env.addEventListener('click',open);env.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});btn.addEventListener('click',open);
+})();
+</script>
+</body>
+</html>
